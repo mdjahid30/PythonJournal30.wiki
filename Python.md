@@ -7,7 +7,7 @@ Python is one of the simple programming language. It is used for ***web developm
    4. **Under the Hood:**
 
 ### 1) Syntax and Semantics:
-The code of any languages is similar with other language. But the most unique that it doesn't need a ";" (Semi-Colon) at the end of the command. Python uses new lines to complete a command. For example;
+The code of any languages is similar with other language. But the most unique that it doesn't need a "*;*" Semi-Colon at the end of the command. Python uses new lines to complete a command. For example;
 
 > `print ("Hello World!")`
 
@@ -34,3 +34,5 @@ But this code doesn't work because of not using the indentation correctly. :-1:
  else
  print("Seriously!!")
 ```
+
+
