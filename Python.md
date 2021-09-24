@@ -7,6 +7,8 @@ Python is one of the simple programming language. It is used for ***web developm
    4. **Under the Hood**
 
 
+***
+
 ### 1) Syntax and Semantics:
 The code of any languages is similar with other language. But the most unique that it doesn't need a "*;*" Semi-Colon at the end of the command. Python uses new lines to complete a command. For example;
 
@@ -51,6 +53,8 @@ A variable can be given any name by following some conditions that are given bel
 
 
 
+***
+
 
 ### 2) Data Structures and Libraries:
 
@@ -94,6 +98,9 @@ Almost all of the programming language contains libraries that are used in code.
 
 ![Python_MatPlotib](https://www.askpython.com/wp-content/uploads/2020/02/Python-Matplotlib-1024x683.png)
 
+
+***
+
 ### 3) Supported paradigms: 
 Python support the four main programming paradigm.
 * **Functional**
@@ -113,15 +120,19 @@ Python is also a *Object-Oriented* programming language like java. So, it is a b
 
 * **Procedural**
 
-Python is also a procedural programming paradigm which means it performs series of modules that are grouped in functions. So, the code is serially executed. 
+Python is also a *Procedural programming paradigm* which means it performs series of modules that are grouped in functions. So, the code is serially executed. 
 
 * **Imperative**
 
-Python supports imperative programing. It is a paradigm where the program describe the steps that change the state of the computer. So, it technically tells the computer how to accomplish it.
+Python supports *Imperative programing*. It is a paradigm where the program describe the steps that change the state of the computer. So, it technically tells the computer how to accomplish it.
 
  
+***
+
 
 ### 4) Under the Hood:
 
+Python is a lot simpler language than other languages and it is also an Object-Oriented Language. So, it is easy to do complex programming using this language. Even **Google Assistant** is being created using Python. That tells us how effective python is. Python is a *Interpreted language*that means python is directly converted into bytecode than it is executed by python virtual machine. And the Interpreter is used to convert the High-Level Language into machine code. Python manages the memory as **Blocks** which means chunks of memory. The object fills the memory and if it's destroyed the manager fills the space with same size of new object. But you can't know the length of the value stored in the memory address that is accessing so, python cannot access the memory directly.
 
 
+ 
