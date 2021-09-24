@@ -49,6 +49,20 @@ A variable can be given any name by following some conditions that are given bel
 - [ ] Variable can only contain alpha-numeric characters (A-Z) and underscore ( _ ).
 - [ ] Variables in Python are case sensitive.
 
+* **Datatypes**
+
+Python has a lot of datatypes. We are going to discuss a couple of them over here.
+
+*List:* It is a built-in datatype that is used to store a collections of data. The List item are indexed that start from 0 like: List[0], List[1] and so on.
+
+*Dictionaries:* It is also a built-in datatypes that is used store value in key: value pairs. The value can also be referred by using the key name.
+
+A comparison between List and Dictionaries are given below:
+     *List*       |  *Dictionaries*
+----------------  | ---------------
+Collection of data is ordered using index | Collection of data stored in value pairs
+It is changeable                          | It is changeable 
+Creating duplicate members is possible    | Creating duplicate member is not possible.
 
 
 
