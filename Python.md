@@ -94,7 +94,34 @@ Almost all of the programming language contains libraries that are used in code.
 
 ![Python_MatPlotib](https://www.askpython.com/wp-content/uploads/2020/02/Python-Matplotlib-1024x683.png)
 
+### 3) Supported paradigms: 
+Python support the four main programming paradigm.
+* **Functional**
 
+Function is a block of codes that is executed when it is called. It works almost like java. It can take parameters of data and return result of data. When a create function and you want to use it in a class than you have to import it into the class like these:
+ `from function import *`. Example of making a function: -
+```
+def my_function():
+  print("Hello from a function")
+
+my_function()
+```
+ 
+* **Object-Oriented**
+
+Python is also a *Object-Oriented* programming language like java. So, it is a bit complex but it also have a lot of advantages. It support *Inheritance*, that means you can reuse the code. Also *Polymorphism* is usable which increase the flexibility. One can do effective problem solving using OOP python.    
+
+* **Procedural**
+
+Python is also a procedural programming paradigm which means it performs series of modules that are grouped in functions. So, the code is serially executed. 
+
+* **Imperative**
+
+Python supports imperative programing. It is a paradigm where the program describe the steps that change the state of the computer. So, it technically tells the computer how to accomplish it.
+
+ 
+
+### 4) Under the Hood:
 
 
 
