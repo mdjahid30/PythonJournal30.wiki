@@ -49,22 +49,50 @@ A variable can be given any name by following some conditions that are given bel
 - [ ] Variable can only contain alpha-numeric characters (A-Z) and underscore ( _ ).
 - [ ] Variables in Python are case sensitive.
 
+
+
+
+### 2) Data Structures and Libraries:
+
 * **Datatypes**
 
 Python has a lot of datatypes. We are going to discuss a couple of them over here.
 
-*List:* It is a built-in datatype that is used to store a collections of data. The List item are indexed that start from 0 like: List[0], List[1] and so on.
+*List:* It is a built-in datatype that is used to store a collections of data. The List item are indexed that start from 0 like: `List[0]`, `List[1]` and so on. Example: -
+```
+thislist = ["apple", "banana", "cherry"]
+print(thislist)
+```
 
-*Dictionaries:* It is also a built-in datatypes that is used store value in key: value pairs. The value can also be referred by using the key name.
+*Dictionaries:* It is also a built-in datatypes that is used store value in key: value pairs. The value can also be referred by using the key name. Example: -
+```
+thisdict = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+print(thisdict)
+``` 
 
-A comparison between List and Dictionaries are given below:
-     *List*       |  *Dictionaries*
-----------------  | ---------------
-Collection of data is ordered using index | Collection of data stored in value pairs
-It is changeable                          | It is changeable 
-Creating duplicate members is possible    | Creating duplicate member is not possible.
+*Tuple:* This is also a built-in-datatypes that is also used to store a collections of data. This is also indexed like `List`. Example: -
+```
+thistuple = ("Jahid", "Mazed", "Arafat", "Mahmud")
+print(thistuple)
+```
+
+A comparison between **List** and **Dictionaries** and **Tuple** are given below:
+     *List*       |  *Dictionaries*   |  *Tuple* 
+----------------  | ---------------   | ----------------
+Collection of data is ordered using index | Collection of data stored in value pairs   | Collection of data is ordered using index    
+It is changeable                          | It is changeable                           | It is unchangeable 
+Creating duplicate members is possible    | Creating duplicate member is not possible. | Creating duplicate members is possible 
 
 
+* **Libraries**
+Almost all of the programming language contains libraries that are used in code. A library is simply a collection of core modules. It contains the modules that are written in python or C. Here, we are going to provide a few information about **Matplotib** whic is library in python.
+*Matplotib:* This is a graph plotting library in python that serves as a visualization utility. To import matplotib we just write `import matplotib`. Below I have given a image as an example: 
+
+![Python_MatPlotib](https://www.askpython.com/wp-content/uploads/2020/02/Python-Matplotlib-1024x683.png)
 
 
 
